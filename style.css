@@ -1,0 +1,71 @@
+  body {
+            background-color : #654321;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            width: 98%;
+            height: 97vh;
+        }
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#food {
+    background: black;
+}
+
+.nav a {
+    background-color: white;
+    color: black;
+    margin-top: 15px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+  
+#logo {
+            position: absolute;
+            height: auto;
+            width: 650px;
+            top: 50%;
+            left: 52%;
+            transform: translate(-50%, -50%);
+            filter: drop-shadow(0px 0px 60px #BD9A7A);
+}
+
+#adobo {
+            position: fixed;
+            height: 335x;
+            width: 335px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+}
+
+#adobo {
+    animation: popUp 1s ease-out;
+}
+
+@keyframes popUp {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.3);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+p {
+   font-family: 'Fredoka', sans-serif;
+}
